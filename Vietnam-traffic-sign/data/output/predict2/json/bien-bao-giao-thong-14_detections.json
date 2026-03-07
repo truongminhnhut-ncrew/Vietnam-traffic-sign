@@ -1,0 +1,86 @@
+[
+  {
+    "class_id": 14,
+    "class_label": "cam_dung_va_do_xe",
+    "class_label_vi": "cam_dung_va_do_xe",
+    "confidence": 0.6612533330917358,
+    "bbox": [
+      269.6572265625,
+      307.89178466796875,
+      373.1915283203125,
+      411.2151184082031
+    ]
+  },
+  {
+    "class_id": 14,
+    "class_label": "cam_dung_va_do_xe",
+    "class_label_vi": "cam_dung_va_do_xe",
+    "confidence": 0.622033417224884,
+    "bbox": [
+      142.595947265625,
+      306.97198486328125,
+      247.2236328125,
+      411.8535461425781
+    ]
+  },
+  {
+    "class_id": 14,
+    "class_label": "cam_dung_va_do_xe",
+    "class_label_vi": "cam_dung_va_do_xe",
+    "confidence": 0.5860192775726318,
+    "bbox": [
+      12.30923843383789,
+      305.197509765625,
+      120.50524139404297,
+      411.32470703125
+    ]
+  },
+  {
+    "class_id": 78,
+    "class_label": "canh_bao_cong_truong",
+    "class_label_vi": "canh_bao_cong_truong",
+    "confidence": 0.5118359923362732,
+    "bbox": [
+      270.4999694824219,
+      450.1824951171875,
+      370.15460205078125,
+      541.7282104492188
+    ]
+  },
+  {
+    "class_id": 106,
+    "class_label": "duong_cam",
+    "class_label_vi": "duong_cam",
+    "confidence": 0.3950284421443939,
+    "bbox": [
+      13.427472114562988,
+      30.620229721069336,
+      119.3625259399414,
+      134.70606994628906
+    ]
+  },
+  {
+    "class_id": 14,
+    "class_label": "cam_dung_va_do_xe",
+    "class_label_vi": "cam_dung_va_do_xe",
+    "confidence": 0.3497717082500458,
+    "bbox": [
+      395.851806640625,
+      305.9621276855469,
+      497.7593078613281,
+      411.5460510253906
+    ]
+  },
+  {
+    "class_id": 87,
+    "class_label": "canh_bao_nhieu_cho_ngoat_lien_tiep",
+    "class_label_vi": "canh_bao_nhieu_cho_ngoat_lien_tiep",
+    "confidence": 0.33388999104499817,
+    "bbox": [
+      17.24139404296875,
+      448.9481201171875,
+      117.10319519042969,
+      542.5242309570312
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "class_id": 178,
+    "class_label": "toc_do_toi_da_40km-h",
+    "class_label_vi": "toc_do_toi_da_40km-h",
+    "confidence": 0.6886103749275208,
+    "bbox": [
+      268.69085693359375,
+      380.7464599609375,
+      328.8680419921875,
+      465.87890625
+    ]
+  },
+  {
+    "class_id": 178,
+    "class_label": "toc_do_toi_da_40km-h",
+    "class_label_vi": "toc_do_toi_da_40km-h",
+    "confidence": 0.5091432929039001,
+    "bbox": [
+      394.5013427734375,
+      380.9877014160156,
+      454.67767333984375,
+      469.5085144042969
+    ]
+  }
+]
